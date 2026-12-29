@@ -4,10 +4,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg' */
 import './App.css'
 import Navbar from './Navbar'
-import Course from './Course';
-import artificial from './assets/A.jpeg'
-import machine from './assets/B.jpeg'
-import quantam from './assets/C.jpeg'
+import CourseList from './CourseList'
 
 function App() {
   //const [count, setCount] = useState(0)
@@ -125,12 +122,8 @@ function App() {
       <section id="spacer"></section>
     </> */
     <>
-    {/* <Navbar/> */}
-    <Course name="Friendly Tech" price="$200" course="Artificial intelligence & Data science" image={artificial} show={true}/>
-
-    <Course name="Mass Technology" price="$200" course="Machine Learning & Deep learning" image={machine} show={true}/>
-
-    <Course  name="Solutezch " price="$200" course="Quntam Computing " image={quantam} show={true}/>
+    
+    <CourseList/>
     </>
     
     

@@ -20,6 +20,8 @@ function Course(proms){
             <div className="card">Course is not available</div>
         )
     }
+
+    
     
 }
 export default Course 
