@@ -2,7 +2,7 @@ import Course from './Course';
 import artificial from './assets/A.jpeg'
 import machine from './assets/B.jpeg'
 import quantam from './assets/C.jpeg'
-import { useState } from 'react';
+import { useState,useEffect } from 'react';
 
 function CourseList(){
     
@@ -32,6 +32,11 @@ function CourseList(){
         }
         
     ])
+
+    //Effect Hook in react\
+    useEffect(()=>{
+        console.log("use effect hook")
+    })
     function handledelete(id){
         const newcourse=course.filter((course)=>course.id!=id);
         setcourse(newcourse)
