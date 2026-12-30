@@ -22,7 +22,8 @@ function Course(proms){
                 <p>{proms.price}</p>
                 <h5>{proms.course}</h5>
                 <button onClick={(event)=>click(20,event)}>Join Now</button>
-                <p>{purchase ? "Already purchsed":"get it now"} </p>
+                <p>{ purchase ? "Already purchsed":"get it now"} </p>
+                <button onClick={()=>proms.delete(proms.id)}>Delete</button>
             </div></>
             
         );

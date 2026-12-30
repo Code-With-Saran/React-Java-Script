@@ -2,10 +2,12 @@ import Course from './Course';
 import artificial from './assets/A.jpeg'
 import machine from './assets/B.jpeg'
 import quantam from './assets/C.jpeg'
+import { useState } from 'react';
 
 function CourseList(){
+    
     // dynamic content load 
-    const course=[
+    const [course,setcourse]=useState([
         
         {   id:1,
             name :"Friendly Tech",
@@ -29,8 +31,12 @@ function CourseList(){
             show:true
         }
         
-    ]
-    
+    ])
+    function handledelete(id){
+        const newcourse=course.filter((course)=>course.id!=id);
+        setcourse(newcourse)
+    }
+
     course.sort((x,y)=>y.price-x.price) // in this line demonstrate the sort
     //const vfm=course.filter((course)=>course.price>=200)// filter function in react 
     // to map that dynamic content
@@ -40,7 +46,9 @@ function CourseList(){
     price={course.price} 
     course={course.course} 
     image={course.image} 
-    show={course.show}/>)
+    show={course.show}
+    delete={handledelete}
+    id={course.id}/>)
     return (
         <>
         {courseslist}</>
