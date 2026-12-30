@@ -30,6 +30,7 @@ function CourseList(){
         }
         
     ]
+    
     course.sort((x,y)=>y.price-x.price) // in this line demonstrate the sort
     //const vfm=course.filter((course)=>course.price>=200)// filter function in react 
     // to map that dynamic content
