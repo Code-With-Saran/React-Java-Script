@@ -35,7 +35,13 @@ function CourseList(){
 
     //Effect Hook in react\
     useEffect(()=>{
-        console.log("use effect hook")
+        
+        //i use effect hook to fetch the data from API
+        fetch('https://jsonplaceholder.typicode.com/posts')
+        .then(Response=>{
+            console.log(Response);
+            return Response.json()
+        }).then(data=>console.log(data))
     })
     function handledelete(id){
         const newcourse=course.filter((course)=>course.id!=id);
