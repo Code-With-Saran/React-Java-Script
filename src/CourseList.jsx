@@ -12,16 +12,29 @@ function CourseList(){
     // dynamic content load 
     const [course,setcourse]=useState()
 
+    const[error,seterror]=useState()
+
     //Effect Hook in react\
     useEffect(()=>{
+        setTimeout(()=>{
         
         //i use effect hook to fetch the data from API
         fetch('http://localhost:3000/courses')
         .then(Response=>{
+            if(!Response.ok){
+                throw Error("Couldn't load"); 
+            }
             console.log(Response);
             return Response.json()
         }).then(data=>setcourse(data))
+        .catch((error)=>{console.log(error.message);
+            seterror(error.message)})
+         },1000 )
     },[])
+    // here i handle errors
+    
+    
+
     function handledelete(id){
         const newcourse=course.filter((course)=>course.id!=id);
         setcourse(newcourse)
@@ -33,7 +46,12 @@ function CourseList(){
     //inside that i create arrow function 
 
     if(!course){
-        return <></>}
+        return (
+        <>
+        {!error && <p>loading...</p>}
+        {error && <p>{error}</p>}
+        </>
+        )}
 
     const courseslist=course.map((course)=><Course key={course.id}
     name={course.name} 
