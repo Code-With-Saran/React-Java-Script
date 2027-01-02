@@ -1,0 +1,115 @@
+.Header {
+  text-align: center;
+}
+
+/* Main Footer Wrapper */
+.site-footer {
+  background-color: #111827; /* Dark slate background */
+  color: #d1d5db;            /* Soft light-gray text */
+  padding: 50px 20px 20px;
+  font-family: sans-serif;
+}
+
+/* Responsive Multi-Column Grid */
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+/* Headings */
+.footer-col h3,
+.footer-col h4 {
+  color: #ffffff;
+  margin-bottom: 16px;
+  font-size: 1.2rem;
+}
+
+/* Paragraphs & List Items */
+.footer-col p {
+  line-height: 1.6;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+/* Links & Hover Effect */
+.footer-col ul li a {
+  color: #d1d5db;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-col ul li a:hover {
+  color: #38bdf8; /* Highlight color on hover */
+}
+
+/* Bottom Copyright Bar */
+.footer-bottom {
+  max-width: 1200px;
+  margin: 40px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid #374151;
+  text-align: center;
+  font-size: 0.875rem;
+  color: #9ca3af;
+}
+
+/* Main Header / Hero Banner */
+.Header {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); /* Deep modern navy */
+  color: #ffffff;
+  padding: 64px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 4px solid #38bdf8; /* Subtle accent line */
+}
+
+/* Company Title */
+.Header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  letter-spacing: -0.5px;
+  color: #f8fafc;
+}
+
+/* Company Description */
+.Header p {
+  max-width: 760px; /* Keeps lines readable instead of stretching too wide */
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #cbd5e1;
+  margin: 0;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+  .Header {
+    padding: 44px 16px;
+  }
+
+  .Header h1 {
+    font-size: 1.85rem;
+  }
+
+  .Header p {
+    font-size: 0.95rem;
+  }
+}
+
+
